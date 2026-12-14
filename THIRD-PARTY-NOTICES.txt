@@ -327,10 +327,10 @@ THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR 
 
 
 ================================================================
-OpenStreetMap data (speed/cams.json: fixed speed cameras and average speed checks; road/max.json: speed limits of the bigger roads; Netherlands and Belgium; airport/<code>.json: walking maps of airports)
+OpenStreetMap data (speed/cams.json: fixed speed cameras and average speed checks; road/max.json: speed limits of the bigger roads; Netherlands and Belgium; airport/<code>.json: walking maps of airports; shops/super.json: where supermarkets are, iPhone app only)
 © OpenStreetMap contributors. https://www.openstreetmap.org/copyright
 Made available under the Open Database License (ODbL) 1.0: https://opendatacommons.org/licenses/odbl/1-0/
-Snappo's extracts (speed/cams.json, road/max.json, airport/<code>.json, and airport maps made on the phone on request) are Derivative Databases of OpenStreetMap and is offered under the same
+Snappo's extracts (speed/cams.json, road/max.json, airport/<code>.json, shops/super.json, and airport maps made on the phone on request) are Derivative Databases of OpenStreetMap and is offered under the same
 Open Database License 1.0; they are published as-is with every build of the Snappo website.
 ================================================================
 
