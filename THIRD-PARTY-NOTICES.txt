@@ -47,7 +47,7 @@ tiles/ Tile photos (small, cropped, colour-graded; some combined two photos with
        stocks.jpg   Stocks           Rafael Minguet Delgado (Pexels 38412413)
        markets.jpg  Markets          César O'neill (Pexels 33367162)
        priv.jpg     Privacy          Pixabay (Pexels 164425)
-       pays.jpg, dutch.jpg, recipes.jpg: Snappo's own drawings.
+       pays.jpg, dutch.jpg, recipes.jpg, ny.jpg (New Year's Eve): Snappo's own drawings.
 
 Some files were renamed (for example eng-data.wasm, mn-*.wasm) so the app can load and cache them; their contents are unchanged.
 
